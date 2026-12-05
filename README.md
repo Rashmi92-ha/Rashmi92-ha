@@ -189,7 +189,9 @@ graph LR
 
 ## 📊 GitHub Analytics
 
-\<p align="left">   \<a href="[https://mini-project-iota-rosy.vercel.app](https://mini-project-iota-rosy.vercel.app)">     \<img src="[https://img.shields.io/website?url=https%3A%2F%2Fmini-project-iota-rosy.vercel.app&up_message=online&down_message=offline&label=live%20demo&style=for-the-badge](https://img.shields.io/website?url=https%3A%2F%2Fmini-project-iota-rosy.vercel.app\&up_message=online\&down_message=offline\&label=live%20demo\&style=for-the-badge)" alt="Live Demo Status" />   \</a>   \&nbsp;\&nbsp;\&nbsp;   \<img src="[https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Deployed on Vercel" /> \</p>
+<p align="left">   <a href="https://sage-sopapillas-800d64.netlify.app">     <img src="https://img.shields.io/website?url=https%3A%2F%2Fsage-sopapillas-800d64.netlify.app&up_message=online&down_message=offline&label=frontend&style=for-the-badge" alt="Frontend Status" />   </a>   &nbsp;   <a href="https://ecommerce-backend-5m0j.onrender.com">     <img src="https://img.shields.io/website?url=https%3A%2F%2Fecommerce-backend-5m0j.onrender.com&up_message=online&down_message=offline&label=backend&style=for-the-badge" alt="Backend Status" />   </a> </p>
+
+<p align="left">   <img src="https://img.shields.io/badge/Frontend-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Frontend Hosting" />   <img src="https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Backend Hosting" />   <img src="https://img.shields.io/badge/Database-MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="Database" /> </p>
 
 ### 📌 Summary Snapshot
 
