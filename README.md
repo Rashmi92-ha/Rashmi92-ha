@@ -93,6 +93,21 @@ React + Tailwind CSS → Axios → Express REST API → MongoDB Atlas
 
 **Tech Stack:** React, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT, Axios.
 
+### 🔑 Demo Login Credentials
+
+Explore the application using the following demo accounts:
+
+| Role | Email | Password |
+|---|---|---|
+| User | `user@example.com` | `User@123` |
+| Admin | `rashmi@test.com` | `secret123` |
+
+**Access:**
+- **User:** Browse products, manage the shopping cart, and explore user features.
+- **Admin:** Access the admin dashboard and manage products.
+
+*These are demonstration accounts intended for testing purposes only.*
+
 ---
 
 ### 📊 Employee Management System — Full-Stack Application with AI
