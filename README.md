@@ -1,7 +1,9 @@
 # Hi there, I'm Rashmi KS 👋
 
-🅰️ **Angular Developer | TypeScript | JavaScript | RxJS**
-📍 Bangalore, Karnataka | 🚀 Open to Angular / Frontend / Full-Stack opportunities
+🚀 Full-Stack Developer | React | Node.js | Express.js  
+🤖 RAG & LLM Applications | AI-Powered Applications  
+💻 Angular | TypeScript | JavaScript | RxJS  
+📍 Bangalore, Karnataka | Open to Full-Stack / Frontend Developer Opportunities
 
 - 💼 2+ years of professional experience building Angular applications in a client project environment.
 - 🔭 Experienced in reusable components, custom directives, RxJS data streams, REST API integration, and performance optimization.
