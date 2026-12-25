@@ -1,225 +1,211 @@
 # Hi there, I'm Rashmi KS 👋
 
-🚀 Full-Stack Developer | React | Node.js | Express.js  
-🤖 RAG & LLM Applications | AI-Powered Applications  
-💻 Angular | TypeScript | JavaScript | RxJS  
-📍 Bangalore, Karnataka | Open to Full-Stack / Frontend Developer Opportunities
+### Angular & Full-Stack Developer | React | TypeScript | JavaScript
 
-- 💼 2+ years of professional experience building Angular applications in a client project environment.
-- 🔭 Experienced in reusable components, custom directives, RxJS data streams, REST API integration, and performance optimization.
-- 🛠️ Building full-stack applications using Angular, React, Node.js, Express.js, and MongoDB.
-- ⚛️ Developing React projects with Tailwind CSS, including a Smart Expense Tracker and MERN E-Commerce Application.
-- 🤖 Integrated Google's Gemini API to generate AI-powered dashboard explanations in my Employee Management System.
-- 🌱 Continuously learning Java, SQL, backend development, and full-stack application architecture through the GUVI x HCL program.
-- 🎯 Looking for Angular / Frontend Developer roles, with opportunities to grow into full-stack development.
-- 📫 [Connect with me on LinkedIn](https://www.linkedin.com/in/rashmiks-dev/)
+💻 Building responsive web applications and reusable UI components  
+⚛️ React | Angular | Node.js | Express.js  
+🗄️ MongoDB | MySQL | REST APIs  
+📍 Bengaluru, Karnataka | Open to Angular / Frontend / Full-Stack Developer Opportunities
 
 ---
 
-## 🛠️ Tech Stack
+## 👩‍💻 About Me
 
-<p> <img src="https://img.shields.io/badge/-Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" /> <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" /> <img src="https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/-Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> </p>
-
----
-
-## 🧭 Skill Map
-
-```mermaid
-graph LR
-    A[Rashmi K S] --> B[Frontend]
-    A --> C[Backend]
-    A --> D[Database]
-    A --> E[Tools]
-
-    B --> B1[Angular / TypeScript]
-    B --> B2[JavaScript / RxJS]
-    B --> B3[HTML5 / CSS3]
-    B --> B4[React / Tailwind CSS]
-
-    C --> C1[Java / OOP]
-    C --> C2[Node.js / Express]
-
-    D --> D1[MongoDB]
-    D --> D2[MySQL]
-
-    E --> E1[Git / GitHub]
-    E --> E2[REST APIs]
-```
+- 2+ years of professional experience developing enterprise frontend applications using Angular and TypeScript.
+- Experienced in reusable components, Reactive Forms, RxJS, REST API integration, and frontend performance optimization.
+- Building full-stack applications using React, Node.js, Express.js, and MongoDB.
+- Hands-on experience implementing authentication, JWT, refresh-token rotation, and role-based authorization.
+- Interested in building scalable applications and integrating AI-powered features.
+- Continuously strengthening my full-stack development skills through hands-on projects and technical learning.
 
 ---
 
-## 🗺️ Learning Roadmap
+## 🛠️ Technical Skills
 
-```mermaid
-graph LR
-    A[Angular / TypeScript / RxJS] --> B[Java & OOP]
-    B --> C[SQL / MySQL]
-    C --> D[MERN Stack]
-    D --> E[Full-Stack Developer]
+**Frontend Development**
 
-    style A fill:#DD0031,color:#fff
-    style B fill:#007396,color:#fff
-    style C fill:#4479A1,color:#fff
-    style D fill:#47A248,color:#fff
-    style E fill:#333,color:#fff
-```
+- Angular, React.js, TypeScript, JavaScript (ES6+)
+- React Hooks, Context API, React Router, Props and State
+- RxJS, Reactive Forms, Component Architecture
+- HTML5, CSS3, SCSS, Tailwind CSS, Responsive Design
+
+**Backend Development**
+
+- Node.js, Express.js
+- REST API Development and Integration
+- JWT Authentication, Refresh Tokens, Role-Based Authorization
+- Request Validation, Error Handling, Winston Logging
+
+**Databases**
+
+- MongoDB, MongoDB Atlas, Mongoose
+- MySQL, SQL
+
+**Programming**
+
+- Java, Object-Oriented Programming, Collections, File I/O
+
+**Tools & Platforms**
+
+- Git, GitHub, Postman
+- Swagger / OpenAPI
+- Vercel, Netlify, Render
+- Docker, Chrome DevTools
+
+**AI Integration**
+
+- Google Gemini API
+- OpenAI API
+- Hugging Face Transformers
+- Retrieval-Augmented Generation (RAG)
+- Qdrant Vector Database
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-### 🛒 MERN E-Commerce Application
+### 1. DevTrack – Developer Portfolio & Productivity Platform
 
-A full-stack e-commerce application built using React, Node.js, Express.js, and MongoDB Atlas, with separate frontend and backend applications.
+A full-stack developer platform combining a personal portfolio, project management, coding progress tracking, GitHub integration, and an admin dashboard.
 
 **Key Features**
+- JWT authentication with refresh-token rotation and secure logout.
+- Role-based authorization and admin user management.
+- Admin analytics dashboard.
+- Coding tracker and project management.
+- GitHub profile and repository integration.
+- Swagger API documentation.
+- Health checks and structured logging using Winston.
+- Backend automated testing with Jest, Supertest, and MongoDB Memory Server.
+- React route-based lazy loading and code splitting.
 
-- 🔐 JWT-based authentication and protected routes.
-- 👤 Role-based authorization for users and administrators.
-- 📦 Product management with product listings, details, and category filtering.
-- 🛍️ Shopping cart and order management modules.
-- 🔒 Admin-only product creation, updating, and deletion.
-- ✅ Backend request validation and centralized error handling.
-- 📝 Structured logging with Winston.
-- 🌐 REST API integration between React frontend and Express backend.
-
-**Architecture**
-
-React + Tailwind CSS → Axios → Express REST API → MongoDB Atlas
+**Tech Stack:** React, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT, Jest, Supertest.
 
 **Links**
+- 🌐 [Live Application](https://devtra.netlify.app)
+- ⚙️ [Backend API](https://devtrack-api-h5dj.onrender.com)
+- 📁 [GitHub Repository](https://github.com/Rashmi92-ha/devtrack-portfolio)
 
-- 🌐 [Live Frontend](https://sage-sopapillas-800d64.netlify.app)
-- ⚙️ [Backend API](https://ecommerce-backend-5m0j.onrender.com)
-- 📁 Frontend and backend repository links can be added here.
+---
+
+### 2. AI-Powered Document Q&A Chatbot
+
+A document question-answering application using Retrieval-Augmented Generation (RAG) to retrieve relevant information from uploaded documents and generate contextual responses.
+
+**Key Features**
+- PDF and text document uploads.
+- Text chunking and embedding generation.
+- Semantic search using Qdrant.
+- AI-generated answers using the OpenAI API.
+- Hugging Face sentence-transformer embeddings.
+
+**Tech Stack:** React, Tailwind CSS, Node.js, Express.js, Hugging Face Transformers, Qdrant, OpenAI API.
+
+---
+
+### 3. MERN E-Commerce Application
+
+A full-stack e-commerce application with separate frontend and backend applications.
+
+**Key Features**
+- JWT-based authentication and protected routes.
+- Role-based authorization for users and administrators.
+- Product listing, details, and category filtering.
+- Shopping cart and order management.
+- Admin product creation, updating, and deletion.
+- Backend validation, centralized error handling, and Winston logging.
 
 **Tech Stack:** React, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT, Axios.
 
-### 🔑 Demo Login Credentials
-
-Explore the application using the following demo accounts:
-
-| Role | Email | Password |
-|---|---|---|
-| User | `user@example.com` | `User@123` |
-| Admin | `rashmi@test.com` | `secret123` |
-
-**Access:**
-- **User:** Browse products, manage the shopping cart, and explore user features.
-- **Admin:** Access the admin dashboard and manage products.
-
-*These are demonstration accounts intended for testing purposes only.*
+**Links**
+- 🌐 [Live Frontend](https://sage-sopapillas-800d64.netlify.app)
+- ⚙️ [Backend API](https://ecommerce-backend-5m0j.onrender.com)
 
 ---
 
-### 📊 Employee Management System — Full-Stack Application with AI
+### 4. Employee Management System – Full-Stack Application with AI
 
-A deployed employee management platform built with Angular, Node.js, Express.js, and MongoDB Atlas, featuring authentication, employee and department management, invoice summaries, and AI-powered dashboard explanations.
+An employee management platform featuring employee and department management, invoice summaries, authentication, and AI-powered dashboard explanations.
 
 **Key Features**
+- JWT authentication, Angular route guards, and HTTP interceptors.
+- Employee and department management.
+- Invoice management and dashboard summaries.
+- Gemini API integration with rule-based fallback insights.
+- Tenant-scoped backend data access.
 
-- 🔐 JWT-based authentication, route guards, and HTTP interceptor for attaching authentication tokens.
-- 👥 Employee and department management with dashboard summaries.
-- 🧾 Invoice management with paid, pending, and overdue invoice statistics.
-- 🤖 Gemini API integration for natural-language dashboard explanations, with rule-based insights as a fallback.
-- 🏢 Tenant-scoped backend data access for separating tenant data.
-- ☁️ Deployed Angular frontend on Vercel and Node.js backend on Render.
-
-**Architecture**
-
-Angular → REST API → Node.js / Express → MongoDB Atlas
-Node.js → Gemini API for AI-generated explanations
+**Tech Stack:** Angular, TypeScript, Node.js, Express.js, MongoDB, Gemini API.
 
 **Links**
-
-- 💻 [Frontend Repository](https://github.com/Rashmi92-ha/mini-project)
-- ⚙️ [Backend Repository](https://github.com/Rashmi92-ha/mini-project-backend)
 - 🌐 [Live Application](https://mini-project-iota-rosy.vercel.app)
-- 🔌 [Backend Service](https://mini-project-backend-v057.onrender.com)
-
-**Note:** The backend uses free-tier hosting, so the first request after inactivity may take time to respond.
-
-> 🔑 **Demo login:** `demo@example.com` / `Demo@123`
+- 📁 [Frontend Repository](https://github.com/Rashmi92-ha/mini-project)
+- 📁 [Backend Repository](https://github.com/Rashmi92-ha/mini-project-backend)
 
 ---
 
-### 💸 Smart Expense Tracker (React + Tailwind CSS)
+### 5. Smart Expense Tracker
 
-A responsive expense dashboard with summary cards for Total, Food, Travel, and Bills & Others, and an Add Expense button.
+A responsive React expense dashboard with category-based expense summaries and interactive expense management.
 
-- 🔹 **Key Concepts:** React props, state, and event handling, with expense data shared between components so totals update as expenses are added.
-- 🌐 [Live Application](https://silver-cannoli-c16a95.netlify.app/)
+**Key Concepts:** React components, props, state, event handling, and shared component data.
 
----
-
-### ✅ Personal Productivity Dashboard (HTML + CSS + JavaScript)
-
-A profile and task manager built with vanilla JavaScript, organised into ES modules.
-
-```mermaid
-graph TD
-    Main[main.js] --> Storage[storage.js]
-    Main --> Profile[profile.js]
-    Main --> Tasks[tasks.js]
-    Main --> JSONIO[jsonIO.js]
-    Main --> UI[ui.js]
-    Storage -- localStorage --> Data[(profile + tasks)]
-    Storage -- sessionStorage --> Session[(filter + draft)]
-```
-
-- 🔹 **Key Implementations:** Persisted tasks and profile in `localStorage`, kept temporary session data in `sessionStorage`, supported JSON export and import with validation, and rendered nested user data safely using optional chaining and `textContent`.
+🌐 [Live Application](https://silver-cannoli-c16a95.netlify.app)
 
 ---
 
-### ☕ Student Management System (CLI Program)
+### 6. Personal Productivity Dashboard
 
-A console-driven Java application built around Object-Oriented Programming principles to manage student records efficiently.
+A JavaScript application for managing user profiles and tasks, organized using ES modules.
 
-```mermaid
-graph TD
-    Main[Main - CLI Menu] --> SM[StudentManager]
-    SM --> S[Student]
-    SM -- save/load --> File[(students.txt)]
-```
-
-- 🔹 **Key Implementations:** Object-Oriented Programming, Java Collections Framework (`ArrayList`), and File I/O for persistent student records.
-- 📁 **Repository:** [StudentManagementSystem](https://github.com/Rashmi92-ha/StudentManagementSystem)
+**Key Concepts:** ES modules, localStorage, sessionStorage, JSON import/export, and DOM manipulation.
 
 ---
 
-### 🗄️ Library Management Database (MySQL)
+### 7. Student Management System – Java
 
-A relational database that manages books, users, and borrowing transactions, with stored procedures for issuing and returning books and views for tracking overdue items and fines.
+A console-based student management application using Object-Oriented Programming principles.
 
-```mermaid
-graph LR
-    U[(Users)] --> T[(Transactions)]
-    B[(Books)] --> T
-    P[issue_book / return_book] --> T
-    P --> B
-```
+**Key Concepts:** Java, OOP, ArrayList, Collections Framework, and File I/O.
 
-- 🔹 **Key Implementations:** Designed related tables with foreign keys and CHECK constraints, wrote stored procedures using transactions and row locking to keep copy counts accurate, and built tracking queries, views, and an index for overdue books and fines.
-- 📁 **Repository:** [library-management-db](https://github.com/Rashmi92-ha/library-management-db)
+📁 [GitHub Repository](https://github.com/Rashmi92-ha/StudentManagementSystem)
+
+---
+
+### 8. Library Management Database – MySQL
+
+A relational database project for managing books, users, and borrowing transactions.
+
+**Key Concepts:** SQL, foreign keys, constraints, stored procedures, transactions, views, and overdue tracking.
+
+📁 [GitHub Repository](https://github.com/Rashmi92-ha/library-management-db)
+
+---
+
+## 📚 Continuous Learning
+
+- Strengthening React and advanced frontend development concepts.
+- Improving Node.js and Express.js backend development.
+- Practising Java, OOP, SQL, and problem-solving.
+- Exploring application architecture, testing, and performance optimization.
+- Learning through hands-on full-stack projects.
 
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="left">   <a href="https://sage-sopapillas-800d64.netlify.app">     <img src="https://img.shields.io/website?url=https%3A%2F%2Fsage-sopapillas-800d64.netlify.app&up_message=online&down_message=offline&label=frontend&style=for-the-badge" alt="Frontend Status" />   </a>   &nbsp;   <a href="https://ecommerce-backend-5m0j.onrender.com">     <img src="https://img.shields.io/website?url=https%3A%2F%2Fecommerce-backend-5m0j.onrender.com&up_message=online&down_message=offline&label=backend&style=for-the-badge" alt="Backend Status" />   </a> </p>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rashmi92-ha&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
 
-<p align="left">   <img src="https://img.shields.io/badge/Frontend-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Frontend Hosting" />   <img src="https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Backend Hosting" />   <img src="https://img.shields.io/badge/Database-MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="Database" /> </p>
-
-### 📌 Summary Snapshot
-
-- 📦 **9+ public repositories** covering Angular, Java, MySQL, React, and Node.js.
-- ⚙️ **MEAN stack application** with JWT authentication, route guards, HTTP interceptors, and a responsive data dashboard.
-- 🛒 **MERN E-Commerce application** with authentication, role-based access, product management, and shopping modules.
-- ⚛️ **React + Tailwind CSS expense dashboard** built around props, state, and event handling.
-- 🧩 **Vanilla JavaScript productivity application** with ES modules, browser storage, and JSON import/export.
-- ☕ **Java CLI application** built with OOP, Collections Framework, and File I/O persistence.
-- 🗄️ **MySQL database project** with foreign keys, stored procedures, views, and overdue tracking.
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashmi92-ha&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+## 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/rashmiks-dev/)
+- 💻 [GitHub](https://github.com/Rashmi92-ha)
+
+⭐ Thanks for visiting my profile! Feel free to explore my projects and connect with me.
