@@ -2,7 +2,7 @@
 
 ### Angular & Full-Stack Developer | React | TypeScript | JavaScript
 
-💻 Building responsive web applications and reusable UI components  
+💻 Building responsive web applications and reusable UI components 
 ⚛️ React | Angular | Node.js | Express.js  
 🗄️ MongoDB | MySQL | REST APIs  
 📍 Bengaluru, Karnataka | Open to Angular / Frontend / Full-Stack Developer Opportunities
