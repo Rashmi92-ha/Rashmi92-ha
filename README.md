@@ -2,9 +2,9 @@
 
 ### Angular & Full-Stack Developer | React | TypeScript | JavaScript
 
-💻 Building responsive web applications and reusable UI components 
-⚛️ React | Angular | Node.js | Express.js  
-🗄️ MongoDB | MySQL | REST APIs  
+💻 Building responsive web applications and reusable UI components
+⚛️ Angular | React | Node.js | Express.js
+🗄️ MongoDB | MySQL | REST APIs
 📍 Bengaluru, Karnataka | Open to Angular / Frontend / Full-Stack Developer Opportunities
 
 ---
@@ -12,53 +12,58 @@
 ## 👩‍💻 About Me
 
 - 2+ years of professional experience developing enterprise frontend applications using Angular and TypeScript.
-- Experienced in reusable components, Reactive Forms, RxJS, REST API integration, and frontend performance optimization.
+- Experienced in reusable components, Reactive Forms, RxJS, REST API integration, and performance optimization.
 - Building full-stack applications using React, Node.js, Express.js, and MongoDB.
-- Hands-on experience implementing authentication, JWT, refresh-token rotation, and role-based authorization.
-- Interested in building scalable applications and integrating AI-powered features.
-- Continuously strengthening my full-stack development skills through hands-on projects and technical learning.
+- Hands-on experience with JWT authentication, refresh-token rotation, and role-based authorization.
+- Interested in scalable applications and AI-powered integrations.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Frontend Development**
+**Frontend:** Angular, React.js, TypeScript, JavaScript, RxJS, React Hooks, Context API, React Router, HTML5, CSS3, SCSS, Tailwind CSS.
 
-- Angular, React.js, TypeScript, JavaScript (ES6+)
-- React Hooks, Context API, React Router, Props and State
-- RxJS, Reactive Forms, Component Architecture
-- HTML5, CSS3, SCSS, Tailwind CSS, Responsive Design
+**Backend:** Node.js, Express.js, REST APIs, JWT, Refresh Tokens, Role-Based Authorization, Winston.
 
-**Backend Development**
+**Databases:** MongoDB, MongoDB Atlas, Mongoose, MySQL, SQL.
 
-- Node.js, Express.js
-- REST API Development and Integration
-- JWT Authentication, Refresh Tokens, Role-Based Authorization
-- Request Validation, Error Handling, Winston Logging
+**Programming:** Java, OOP, Collections, File I/O.
 
-**Databases**
+**Tools:** Git, GitHub, Postman, Swagger, Vercel, Netlify, Render, Docker.
 
-- MongoDB, MongoDB Atlas, Mongoose
-- MySQL, SQL
+**AI & RAG:** Google Gemini API, OpenAI API, Hugging Face Transformers, Qdrant, Retrieval-Augmented Generation.
 
-**Programming**
+---
 
-- Java, Object-Oriented Programming, Collections, File I/O
+## 🧭 Skill Map
 
-**Tools & Platforms**
+```mermaid
+graph TD
+    A["Rashmi KS"] --> B["Frontend Development"]
+    A --> C["Backend Development"]
+    A --> D["Databases"]
+    A --> E["Programming"]
+    A --> F["Tools & AI"]
 
-- Git, GitHub, Postman
-- Swagger / OpenAPI
-- Vercel, Netlify, Render
-- Docker, Chrome DevTools
+    B --> B1["Angular"]
+    B --> B2["React"]
+    B --> B3["TypeScript / JavaScript"]
+    B --> B4["RxJS / Tailwind CSS"]
 
-**AI Integration**
+    C --> C1["Node.js"]
+    C --> C2["Express.js"]
+    C --> C3["REST APIs / JWT"]
 
-- Google Gemini API
-- OpenAI API
-- Hugging Face Transformers
-- Retrieval-Augmented Generation (RAG)
-- Qdrant Vector Database
+    D --> D1["MongoDB"]
+    D --> D2["MySQL"]
+
+    E --> E1["Java"]
+    E --> E2["OOP / Collections"]
+
+    F --> F1["Git / GitHub"]
+    F --> F2["Postman / Swagger"]
+    F --> F3["Gemini / OpenAI / Qdrant"]
+```
 
 ---
 
@@ -69,6 +74,7 @@
 A full-stack developer platform combining a personal portfolio, project management, coding progress tracking, GitHub integration, and an admin dashboard.
 
 **Key Features**
+
 - JWT authentication with refresh-token rotation and secure logout.
 - Role-based authorization and admin user management.
 - Admin analytics dashboard.
@@ -79,9 +85,22 @@ A full-stack developer platform combining a personal portfolio, project manageme
 - Backend automated testing with Jest, Supertest, and MongoDB Memory Server.
 - React route-based lazy loading and code splitting.
 
+**Architecture**
+
+```mermaid
+flowchart TD
+    A["React Frontend"] --> B["Express REST API"]
+    B --> C["JWT Authentication"]
+    B --> D["MongoDB Atlas"]
+    A --> E["GitHub REST API"]
+    B --> F["Admin Analytics & User Management"]
+    B --> G["Winston Logging / Health Checks"]
+```
+
 **Tech Stack:** React, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT, Jest, Supertest.
 
 **Links**
+
 - 🌐 [Live Application](https://devtra.netlify.app)
 - ⚙️ [Backend API](https://devtrack-api-h5dj.onrender.com)
 - 📁 [GitHub Repository](https://github.com/Rashmi92-ha/devtrack-portfolio)
@@ -93,11 +112,28 @@ A full-stack developer platform combining a personal portfolio, project manageme
 A document question-answering application using Retrieval-Augmented Generation (RAG) to retrieve relevant information from uploaded documents and generate contextual responses.
 
 **Key Features**
+
 - PDF and text document uploads.
 - Text chunking and embedding generation.
 - Semantic search using Qdrant.
 - AI-generated answers using the OpenAI API.
 - Hugging Face sentence-transformer embeddings.
+
+**Architecture**
+
+```mermaid
+flowchart TD
+    A["User Uploads PDF / Text"] --> B["Node.js / Express Backend"]
+    B --> C["Text Extraction & Chunking"]
+    C --> D["Hugging Face Embeddings"]
+    D --> E["Qdrant Vector Database"]
+    F["User Question"] --> G["Question Embedding"]
+    G --> E
+    E --> H["Relevant Context Retrieval"]
+    H --> I["OpenAI API"]
+    I --> J["Generated Answer"]
+    J --> K["React Frontend"]
+```
 
 **Tech Stack:** React, Tailwind CSS, Node.js, Express.js, Hugging Face Transformers, Qdrant, OpenAI API.
 
@@ -108,6 +144,7 @@ A document question-answering application using Retrieval-Augmented Generation (
 A full-stack e-commerce application with separate frontend and backend applications.
 
 **Key Features**
+
 - JWT-based authentication and protected routes.
 - Role-based authorization for users and administrators.
 - Product listing, details, and category filtering.
@@ -115,9 +152,22 @@ A full-stack e-commerce application with separate frontend and backend applicati
 - Admin product creation, updating, and deletion.
 - Backend validation, centralized error handling, and Winston logging.
 
+**Architecture**
+
+```mermaid
+flowchart TD
+    A["React + Tailwind CSS"] --> B["Axios"]
+    B --> C["Express REST API"]
+    C --> D["JWT Authentication"]
+    C --> E["MongoDB Atlas"]
+    C --> F["Product & Order Management"]
+    C --> G["Admin Authorization"]
+```
+
 **Tech Stack:** React, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT, Axios.
 
 **Links**
+
 - 🌐 [Live Frontend](https://sage-sopapillas-800d64.netlify.app)
 - ⚙️ [Backend API](https://ecommerce-backend-5m0j.onrender.com)
 
@@ -128,15 +178,29 @@ A full-stack e-commerce application with separate frontend and backend applicati
 An employee management platform featuring employee and department management, invoice summaries, authentication, and AI-powered dashboard explanations.
 
 **Key Features**
+
 - JWT authentication, Angular route guards, and HTTP interceptors.
 - Employee and department management.
 - Invoice management and dashboard summaries.
 - Gemini API integration with rule-based fallback insights.
 - Tenant-scoped backend data access.
 
+**Architecture**
+
+```mermaid
+flowchart TD
+    A["Angular Frontend"] --> B["Node.js / Express API"]
+    B --> C["JWT Authentication"]
+    B --> D["MongoDB Atlas"]
+    B --> E["Gemini API"]
+    E --> F["AI Dashboard Explanations"]
+    F --> A
+```
+
 **Tech Stack:** Angular, TypeScript, Node.js, Express.js, MongoDB, Gemini API.
 
 **Links**
+
 - 🌐 [Live Application](https://mini-project-iota-rosy.vercel.app)
 - 📁 [Frontend Repository](https://github.com/Rashmi92-ha/mini-project)
 - 📁 [Backend Repository](https://github.com/Rashmi92-ha/mini-project-backend)
@@ -147,7 +211,7 @@ An employee management platform featuring employee and department management, in
 
 A responsive React expense dashboard with category-based expense summaries and interactive expense management.
 
-**Key Concepts:** React components, props, state, event handling, and shared component data.
+**Key Concepts:** React components, props, state, and event handling.
 
 🌐 [Live Application](https://silver-cannoli-c16a95.netlify.app)
 
@@ -157,13 +221,35 @@ A responsive React expense dashboard with category-based expense summaries and i
 
 A JavaScript application for managing user profiles and tasks, organized using ES modules.
 
-**Key Concepts:** ES modules, localStorage, sessionStorage, JSON import/export, and DOM manipulation.
+**Architecture**
+
+```mermaid
+flowchart TD
+    A["main.js"] --> B["storage.js"]
+    A --> C["profile.js"]
+    A --> D["tasks.js"]
+    A --> E["jsonIO.js"]
+    A --> F["ui.js"]
+    B --> G["localStorage / sessionStorage"]
+```
+
+**Key Concepts:** ES modules, browser storage, JSON import/export, and DOM manipulation.
 
 ---
 
 ### 7. Student Management System – Java
 
 A console-based student management application using Object-Oriented Programming principles.
+
+**Architecture**
+
+```mermaid
+flowchart TD
+    A["Main - CLI Menu"] --> B["StudentManager"]
+    B --> C["Student"]
+    B --> D["File I/O"]
+    D --> E["students.txt"]
+```
 
 **Key Concepts:** Java, OOP, ArrayList, Collections Framework, and File I/O.
 
@@ -174,6 +260,16 @@ A console-based student management application using Object-Oriented Programming
 ### 8. Library Management Database – MySQL
 
 A relational database project for managing books, users, and borrowing transactions.
+
+**Architecture**
+
+```mermaid
+flowchart TD
+    A["Users"] --> C["Transactions"]
+    B["Books"] --> C
+    D["issue_book / return_book"] --> C
+    D --> B
+```
 
 **Key Concepts:** SQL, foreign keys, constraints, stored procedures, transactions, views, and overdue tracking.
 
@@ -187,19 +283,14 @@ A relational database project for managing books, users, and borrowing transacti
 - Improving Node.js and Express.js backend development.
 - Practising Java, OOP, SQL, and problem-solving.
 - Exploring application architecture, testing, and performance optimization.
-- Learning through hands-on full-stack projects.
 
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rashmi92-ha&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
+<p align="left">   <img src="https://github-readme-stats.vercel.app/api?username=Rashmi92-ha&show_icons=true&theme=tokyonight" alt="GitHub Stats" /> </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashmi92-ha&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+<p align="left">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashmi92-ha&layout=compact&theme=tokyonight" alt="Top Languages" /> </p>
 
 ---
 
