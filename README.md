@@ -288,9 +288,19 @@ flowchart TD
 
 ## 📊 GitHub Analytics
 
-<p align="left">   <img src="https://github-readme-stats.vercel.app/api?username=Rashmi92-ha&show_icons=true&theme=tokyonight" alt="GitHub Stats" /> </p>
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Rashmi92-ha&show_icons=true&theme=tokyonight"
+    alt="GitHub Stats"
+  />
+</p>
 
-<p align="left">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rashmi92-ha&layout=compact&theme=tokyonight" alt="Top Languages" /> </p>
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rashmi92-ha&layout=compact&theme=tokyonight"
+    alt="Top Languages"
+  />
+</p>
 
 ---
 
