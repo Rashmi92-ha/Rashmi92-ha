@@ -5,7 +5,7 @@
 💻 Building responsive web applications and reusable UI components
 ⚛️ Angular | React | Node.js | Express.js
 🗄️ MongoDB | MySQL | REST APIs
-📍 Bengaluru, Karnataka | Open to Angular / Frontend / Full-Stack Developer Opportunities
+📍 Bengaluru, Karnataka | Open to Full-Stack Developer / Angular / Frontend /  Opportunities
 
 ---
 
